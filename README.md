@@ -3,6 +3,9 @@
 App móvil para reportar **objetos perdidos y encontrados** en la Universidad Anáhuac Mayab.
 Proyecto final de Programación de Dispositivos Móviles.
 
+**Integrantes:** Hector Alejandro Figueredo Añez (00512365), Angel Omar Sanchez Perez (00537287) y
+Johan Ariel Novelo Martinez (00496624).
+
 - **App:** Flutter 3.44 (Android e iOS)
 - **Servicio web:** Node.js 22 con Express 5
 - **Base de datos:** PostgreSQL 17
