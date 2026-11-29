@@ -1,0 +1,45 @@
+name: recupera
+description: "Recupera: objetos perdidos y encontrados de la Universidad Anáhuac Mayab."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_map: ^8.3.2
+  geolocator: ^14.1.2
+  http: ^1.6.0
+  http_parser: ^4.1.2
+  image_picker: ^1.2.4
+  intl: ^0.20.2
+  latlong2: ^0.10.1
+  path: ^1.9.1
+  path_provider: ^2.1.6
+  sqflite: ^2.4.6
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.4.7
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+# Genera los íconos de Android e iOS con: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/icono.png
+  adaptive_icon_background: "#E5601A"
+  adaptive_icon_foreground: assets/icon/icono_frente.png
+  remove_alpha_ios: true
