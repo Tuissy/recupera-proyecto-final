@@ -1,0 +1,5 @@
+# Dependencias y archivos que se generan
+server/node_modules/
+server/uploads/
+docs/~$*
+.DS_Store
